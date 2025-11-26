@@ -1,0 +1,40 @@
+.wrapper {
+  margin-top: 36px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  .title {
+    margin: 0;
+  }
+  .add {
+    margin: 0;
+    padding: 0;
+    background-color: #333;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+
+    &:hover {
+      background-color: rgba($color: lightgray, $alpha: 0.3);
+    }
+  }
+}
+
+.todos {
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  color: lightgray;
+  font-size: 20px;
+  list-style: none;
+  padding: 0;
+}
